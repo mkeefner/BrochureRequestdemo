@@ -11,221 +11,157 @@
     <title>Brochure Request</title>
   </head>
   <body>
-    
-    <div class="container mt-5">
-        <h1>Request a Brochure!</h1>
-        <form class="row g-3" action="https://formsubmit.co/mike@floriangreenhouse.com" method="POST">
-          <!-- Honeypot -->
-           <input type="text" name="_honey" style="display: none;">
 
-           <!-- Disable Captcha -->
-           <input type="hidden" name="_captcha" value="false">
+    <div class="container my-5">
+      <h1>Request a Brochure!</h1>
+      <form class="row g-3" action="https://formsubmit.co/mike@floriangreenhouse.com" method="POST">
+        <!-- Honeypot -->
+        <input type="text" name="_honey" style="display: none;">
 
-            <div class="col-md-6">
-            <label for="firstname" class="form-label">First Name</label>
-            <input type="text" class="form-control" name="First&nbsp;Name" id="firstname" required>
-            </div>
-            <div class="col-md-6">
-                <label for="lastname" class="form-label">Last Name</label>
-                <input type="text" class="form-control" name="Last&nbsp;Name" id="lastname" required>    
-            </div>
-            <div class="col-md-8">
-                <label for="address" class="form-label">Street Address</label>
-                <input type="text" class="form-control" name="Address" id="address" placeholder="123 Greenhouse Way" required> 
-            </div>
-            <div class="col-md-4">
-                <label for="unitnumber" class="form-label">Unit or Apt #</label>
-                <input text="text" class="form-control" name="Unit" id="unitnumber">
-            </div>
-            <div class="col-md-4">
-                <label for="city" class="form-label">City</label>
-                <input type="text" class="form-control" name="City" id="city" required>
-            </div>
-            <div class="col-md-4">
-                <label for="state" class="form-label">State or Province</label> 
-                <input text="text" class="form-control" name="State" id="state" required>
-            </div>
-            <div class="col-md-4">
-                <label for="zip" class="form-label">Zip or Postal Code</label> 
-                <input text="text" class="form-control" name="Zip" id="zip" required>
-            </div> 
-            <div class="col-md-7">
-                <label for="emailinfo" class="form-label">E-mail</label>
-                <input type="email" class="form-control" name="Email" id="emailInfo" required>
-            </div>
-            <div class="col-md-12"></div>
-            
-            <hr class="my-12">
-            
-            <div class="col-md-3">
-                <label for="Use Type"
-                class="form-label">Using For:</label>
-                <select id="Use Type"
-                class="form-control" >
-                  <option value="">Choose...
-                  </option>
-                  <option value="">Residential Use
-                  </option>
-                  <option value="">Commercial Use
-                 
-                </select>
-            </div>
-            <div class="col-md-12">
-            </div>     
-            <div class="col-md-2">
-                <label for="Projection" class="form-label">Projection or Width?</label>
-                <input type="text" class="form-control" Name="Projection" id="Projection" placeholder="12ft">
-            </div>           
-           <div class="col-md-2">
-               <label for="Length" class="form-label">How Long?</label>
-               <input type="text" class="form-control" Name="Length" id="Length" placeholder="20ft">
-            </div>  
-            <div class="col-md-3">
-                <label for="Use Type"
-                class="form-label">Project Start Time Frame:</label>
-                <select id="Use Type"
-                class="form-control" >
-                  <option value="">Choose...
-                  </option>
-                  <option value="">Right Away
-                  </option>
-                  <option value="">3 to 6 Months
-                </option>
-                <option value="">6 months to 1 Year
-                </option>
-                <option value="">1 Year or More
-                </option>
-                </option>
+        <!-- Disable Captcha -->
+        <input type="hidden" name="_captcha" value="false">
 
-                </select>
+        <div class="col-md-6">
+          <label for="firstname" class="form-label">First Name</label>
+          <input type="text" class="form-control" name="First Name" id="firstname" required>
+        </div>
+        <div class="col-md-6">
+          <label for="lastname" class="form-label">Last Name</label>
+          <input type="text" class="form-control" name="Last Name" id="lastname" required>
+        </div>
+        <div class="col-md-8">
+          <label for="address" class="form-label">Street Address</label>
+          <input type="text" class="form-control" name="Address" id="address" placeholder="123 Greenhouse Way" required>
+        </div>
+        <div class="col-md-4">
+          <label for="unitnumber" class="form-label">Unit or Apt #</label>
+          <input type="text" class="form-control" name="Unit" id="unitnumber">
+        </div>
+        <div class="col-md-4">
+          <label for="city" class="form-label">City</label>
+          <input type="text" class="form-control" name="City" id="city" required>
+        </div>
+        <div class="col-md-4">
+          <label for="state" class="form-label">State or Province</label>
+          <input type="text" class="form-control" name="State" id="state" required>
+        </div>
+        <div class="col-md-4">
+          <label for="zip" class="form-label">Zip or Postal Code</label>
+          <input type="text" class="form-control" name="Zip" id="zip" required>
+        </div>
+        <div class="col-md-7">
+          <label for="emailInfo" class="form-label">E-mail</label>
+          <input type="email" class="form-control" name="Email" id="emailInfo" required>
+        </div>
 
-            </div> 
-            <div class="col-md-12">
-                <label for="comments" class="form-label">Comments or Questions</label>
-                <textarea class="form-control" id="comments" name="Comments" rows="3"></textarea>
-            </div>
-            
-           
+        <div class="col-12">
+          <hr class="my-4">
+        </div>
 
-            <div class="col-md-12">
-                <label  for="How" class="form-label">How Did You Find Us?</label>
-            </div>
-            <div class="form-check">
-                <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1">
-                <label class="form-check-label" for="flexRadioDefault1">
-                  Search Engine
-                </label>
-              </div>
-              <div class="form-check">
-                <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2" checked>
-                <label class="form-check-label" for="flexRadioDefault2">
-                  Link from Other Site
-                </label>
-              </div>
-             
-            <div class="form-check">
-                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2" checked>
-                    <label class="form-check-label" for="flexRadioDefault2">
-                      Television Commercial
-                    </label>
-                  </div>
-            <div class="form-check">
-                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2" checked>
-                    <label class="form-check-label" for="flexRadioDefault2">
-                      Radio Commercial
-                    </label>
-            </div><div class="form-check">
-                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2" checked>
-                    <label class="form-check-label" for="flexRadioDefault2">
-                      Other
-                    </label>
-                  </div>
-                  <div class="col-md-6">
-                    <label for="Other" class="form-label">Please Specify</label>
-                    <input type="text" class="form-control" Name="Length" id="Other" >      
-                </div>
-              <div class="form-check">
-                <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2" checked>
-                <label class="form-check-label" for="flexRadioDefault2">
-                  Magazine Ad
-                </label>
-                <div class="col-md-3">
-                    <select id="Use Type"
-                    class="form-control" >
-                      <option value="">Select one...
-                      </option>
-                      <option value="">Better Homes and Gardens
-                      </option>
-                      <option value="">Gardening How-To
-                      </option>
-                      <option value="">Country Home
-                      </option>
-                      <option value="">Fine Gardening
-                      </option>
-                      <option value="">Good Housekeeping
-                      </option>
-                      <option value="">Greenhouse How TO
-                      </option>
-                      <option value="">Home Magazine
-                      </option>
-                      <option value="">Horticulture
-                      </option>
-                      <option value="">House Beautiful
-                      </option>
-                      <option value="">Midwest Living
-                      </option>
-                      <option value="">My Generation
-                      </option>   
-                      <option value="">Renovation Style
-                      </option>
-                      <option value="">Southern Living
-                      </option>
-                      <option value="">This Old House
-                      </option>
-                      <option value="">Traditional Home
-                      </option>
-                      <option value="">Home Power
-                      </option>
-                      <option value="">Builder
-                      </option>
-                      <option value="">Solar Today
-                      </option>
+        <div class="col-md-3">
+          <label for="useType" class="form-label">Using For:</label>
+          <select id="useType" name="Using For" class="form-select">
+            <option value="">Choose...</option>
+            <option value="Residential Use">Residential Use</option>
+            <option value="Commercial Use">Commercial Use</option>
+          </select>
+        </div>
+        <div class="col-12"></div>
+        <div class="col-md-2">
+          <label for="projection" class="form-label">Projection or Width?</label>
+          <input type="text" class="form-control" name="Projection" id="projection" placeholder="12ft">
+        </div>
+        <div class="col-md-2">
+          <label for="length" class="form-label">How Long?</label>
+          <input type="text" class="form-control" name="Length" id="length" placeholder="20ft">
+        </div>
+        <div class="col-md-3">
+          <label for="startTimeFrame" class="form-label">Project Start Time Frame:</label>
+          <select id="startTimeFrame" name="Project Start Time Frame" class="form-select">
+            <option value="">Choose...</option>
+            <option value="Right Away">Right Away</option>
+            <option value="3 to 6 Months">3 to 6 Months</option>
+            <option value="6 Months to 1 Year">6 Months to 1 Year</option>
+            <option value="1 Year or More">1 Year or More</option>
+          </select>
+        </div>
+        <div class="col-12">
+          <label for="comments" class="form-label">Comments or Questions</label>
+          <textarea class="form-control" id="comments" name="Comments" rows="3"></textarea>
+        </div>
 
-                    </select>
-                 </div> 
-        
-              </div>
-  
+        <fieldset class="col-12">
+          <legend class="col-form-label pt-0">How Did You Find Us?</legend>
 
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="How Did You Find Us" id="findSearchEngine" value="Search Engine">
+            <label class="form-check-label" for="findSearchEngine">Search Engine</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="How Did You Find Us" id="findOtherSite" value="Link from Other Site">
+            <label class="form-check-label" for="findOtherSite">Link from Other Site</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="How Did You Find Us" id="findTvCommercial" value="Television Commercial">
+            <label class="form-check-label" for="findTvCommercial">Television Commercial</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="How Did You Find Us" id="findRadioCommercial" value="Radio Commercial">
+            <label class="form-check-label" for="findRadioCommercial">Radio Commercial</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="How Did You Find Us" id="findOther" value="Other">
+            <label class="form-check-label" for="findOther">Other</label>
+          </div>
+          <div class="col-md-6 my-2">
+            <label for="otherSource" class="form-label">Please Specify</label>
+            <input type="text" class="form-control" name="Other Referral Source" id="otherSource">
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="How Did You Find Us" id="findMagazineAd" value="Magazine Ad">
+            <label class="form-check-label" for="findMagazineAd">Magazine Ad</label>
+          </div>
+          <div class="col-md-3 mt-2">
+            <select id="magazineAd" name="Magazine" class="form-select" aria-label="Magazine Ad">
+              <option value="">Select one...</option>
+              <option value="Better Homes and Gardens">Better Homes and Gardens</option>
+              <option value="Gardening How-To">Gardening How-To</option>
+              <option value="Country Home">Country Home</option>
+              <option value="Fine Gardening">Fine Gardening</option>
+              <option value="Good Housekeeping">Good Housekeeping</option>
+              <option value="Greenhouse How-To">Greenhouse How-To</option>
+              <option value="Home Magazine">Home Magazine</option>
+              <option value="Horticulture">Horticulture</option>
+              <option value="House Beautiful">House Beautiful</option>
+              <option value="Midwest Living">Midwest Living</option>
+              <option value="My Generation">My Generation</option>
+              <option value="Renovation Style">Renovation Style</option>
+              <option value="Southern Living">Southern Living</option>
+              <option value="This Old House">This Old House</option>
+              <option value="Traditional Home">Traditional Home</option>
+              <option value="Home Power">Home Power</option>
+              <option value="Builder">Builder</option>
+              <option value="Solar Today">Solar Today</option>
+            </select>
+          </div>
+        </fieldset>
 
-            <div class="form-check">
-                <input class="form-check-input" type="checkbox" value="" name="Snail&nbsp;Mail" id="flexCheckDefault">
-                <label class="form-check-label" for="flexCheckDefault">
-                    Mail Physical Copy Please
-            </div>
-            
-            <div class="col-md-12">
+        <div class="col-12">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" value="Yes" name="Snail Mail" id="mailPhysicalCopy">
+            <label class="form-check-label" for="mailPhysicalCopy">Mail Physical Copy Please</label>
+          </div>
+        </div>
 
-        
-            <div class="d-grid gap-2">
-               <button type="submit" class="btn btn-primary">SUBMIT</button>
-            </div>
-     <div class="col-md-12">
+        <div class="col-12">
+          <div class="d-grid gap-2">
+            <button type="submit" class="btn btn-primary">SUBMIT</button>
+          </div>
+        </div>
+      </form>
+    </div>
 
-            </div>
-    </div> 
-    
-
-
-    <!-- Optional JavaScript; choose one of the two! -->
-
-    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <!-- Bootstrap Bundle with Popper -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ" crossorigin="anonymous"></script>
-
-    <!-- Option 2: Separate Popper and Bootstrap JS -->
-    <!--
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js" integrity="sha384-W8fXfP3gkOKtndU4JGtKDvXbO53Wy8SZCQHczT5FMiiqmQfUpWbYdTil/SxwZgAN" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.min.js" integrity="sha384-skAcpIdS7UcVUC05LJ9Dxay8AXcDYfBJqt1CJ85S/CFujBsIzCIv+l9liuYLaMQ/" crossorigin="anonymous"></script>
-    -->
   </body>
 </html>
